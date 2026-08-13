@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "forwards": [
+    {
+      "name": "api",
+      "local": 8080,
+      "remote": "db.internal:5432",
+      "note": "staging tunnel"
+    },
+    {
+      "name": "metrics",
+      "local": 9100,
+      "remote": "prometheus.internal:9090",
+      "note": "read only scrape"
+    }
+  ]
+}
