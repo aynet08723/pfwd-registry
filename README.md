@@ -26,6 +26,15 @@ $ pfwd check 8080
 | `pfwd check LOCAL` | Exit 3 when the port is claimed |
 | `pfwd show NAME` | Print one entry as key: value lines |
 
+## Exit codes
+
+| Code | Meaning |
+| --- | --- |
+| 0 | success |
+| 1 | registry or entry error |
+| 2 | usage error |
+| 3 | local port conflict |
+
 `PFWD_REGISTRY` overrides the default `~/.config/pfwd/registry.json`.
 
 ## Registry format
