@@ -12,6 +12,12 @@
       "local": 9100,
       "remote": "prometheus.internal:9090",
       "note": "read only scrape"
+    },
+    {
+      "name": "queue",
+      "local": 5672,
+      "remote": "broker.internal:5672",
+      "note": "local client only"
     }
   ]
 }
